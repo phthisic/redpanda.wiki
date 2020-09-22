@@ -112,3 +112,79 @@ tourist attractions has become a common issue that cannot be ignored.
 | 13：30 - 14：00  | 12  | 5  | 4  |
 
 _Table 1 Food waste in a scenic restaurant_
+
+## 2.4 Interview
+### 2.4.1 Interview in a restaurant
+In order to build further understanding of the dinners in tourist attractions, the team has also
+interviewed people who work in a restaurant in the tourist site as well as diners in the
+restaurant about their behaviors of ordering meals and the experience eating in the
+restaurant. The questions we want to figure out are:
+
+* How frequently do diners in the restaurant leave over some food?
+* What do they think about the differences between eating out and at home?
+* What are the diners' motivations of food waste?
+* What are the diners' attitudes towards leftovers?
+* What are the methods of food prediction from their previous experience？
+
+When it comes to the food waste phenomenon among travelers, the restaurant staff
+mentioned that food waste had become a common issue in the restaurant although the
+restaurant had offered a smaller size of dishes. Travelers used to overorder and eat a single
+mouthful of each dish then left it over because they did not come for hunger but want to try
+different dishes at this place. The problem came up in this circumstance is people
+sometimes are unable to predict the amount of a dish.
+
+_"I thought the smaller size would not be as big as this. A plate as big as this is equal to the
+meal for two people in my hometown. "_
+
+Diners in the restaurant may also encounter the problem of having something in the dish that
+they are allergic to, as it was not shown on the menu about all of the ingredients, and
+travelers would not know about the dish when ordering it for the first time. When talking
+about the methods of food prediction to reduce food waste, more than one interviewees
+mentioned the use of apps with review function. One of them said that:
+
+_"I have the habit of checking reviewing apps. Every time I go to a new place, I will open the
+app to search for restaurants with high scores and refer to the food that others have
+ordered."_
+
+Making plans based on others' experience is a commonly used method for them. People's
+experience shows that this method can avoid ordering food with negative evaluation.
+
+Findings from the interview:
+* Travelers usually overorder and leave over food in the restaurant.
+* Food planning is more elaborate at home because there are not many choices.
+* Travelers sometimes failed to predict their appetite before ordering.
+* There is a lack of awareness of food waste among some of the travelers.
+* People are likely to take advice from others when ordering a meal.
+
+### 2.4.2 Interview with a traveller
+We interviewed a Chinese girl who likes travelling and has been to many provinces in China
+and several countries. The interviewee is 28 years old. She has been preferring to travel
+alone since graduating from university while before that, she always traveled with her
+parents. We prepared some questions for the interview:
+
+* What would you eat during a tourist trip?
+* Describe a meal that you most like during a trip.
+* Describe a meal that you most dislike during a trip.
+* What’s the difference between eating/wasting food in a local restaurant and during traveling?
+
+For the first question, the interviewee said that she likes to try the local snacks. Everytime
+before a trip, she would search for special food and even have a plan of which restaurant to
+go to.
+
+_“Of course, I didn’t succeed every time. Some recommendations are for advertising, some are
+because they have more and more customers, the quality is not as satisfied as before. But most of the
+time is because I don’t like it, such as soybean juice, I just don't like it.”_
+
+Well-developed social media has provided many choices and experience for her to refer to.
+But it is hard to tell whether the information is true or is suitable for individuals. When she
+meets unsatisfied foods, especially the cheap food, she would throw them away. And that is
+a quite common thing during a trip.
+
+The original idea to ask second and third questions is because we want to know why the
+food has been wasted. The reason can be different between meals people like or dislike. To
+answer these two questions, she listed many meals and showed us photos she has taken
+(figure 1). But she also admitted much food is left because as a traveler, she cannot take the
+rest away. Another interesting thing is that many hotel’s restaurants would put a label on the
+table and tell their customers to save the food (figure 2). However, she said that she still
+prefers to try many kinds of food and left those she does not like on the table. This situation
+is quite common especially during breakfast in a hotel.
